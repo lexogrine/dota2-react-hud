@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Team, Faction, Player, TeamDraft } from 'dotagsi';
+import { Draft, Team, Faction, Player, TeamDraft } from '@lexogrine/dotagsi';
 import { apiUrl, getAssetURL } from '../../api/api';
 import CameraContainer from '../Camera/Container';
 import { Avatar } from '../Players/Avatar';

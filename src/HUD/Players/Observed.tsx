@@ -1,4 +1,4 @@
-import { Player } from "dotagsi";
+import { Player } from "@lexogrine/dotagsi";
 import React from "react";
 import Ability from "../Ability";
 import CameraContainer from "../Camera/Container";

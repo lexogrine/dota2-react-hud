@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, DraftEntry, Faction, TeamDraft } from 'dotagsi';
+import { Draft, DraftEntry, Faction, TeamDraft } from '@lexogrine/dotagsi';
 import Snow from "./snowflake.png";
 import { getAssetURL } from '../../api/api';
 const PlayerPick = ({ entry, type, active }: { entry: DraftEntry, type: Faction, active: boolean }) => {

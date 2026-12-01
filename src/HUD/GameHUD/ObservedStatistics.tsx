@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Team, Faction, Player, TeamDraft } from 'dotagsi';
+import { Draft, Team, Faction, Player, TeamDraft } from '@lexogrine/dotagsi';
 import TopSideBar from './TopSideBar';
 
 const Statistics = ({ player, type, team, show}: { player: Player | null, type: Faction, team: Team, show: boolean}) => {

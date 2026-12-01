@@ -1,4 +1,4 @@
-import { Player } from "dotagsi";
+import { Player } from "@lexogrine/dotagsi";
 
 export const BOUNTY_RUNES_REASON_ID = 17;
 

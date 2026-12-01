@@ -1,5 +1,5 @@
 import React from 'react';
-import { Team } from 'dotagsi';
+import { Team } from '@lexogrine/dotagsi';
 import * as I from '../../api/interfaces';
 import { apiUrl } from './../../api/api';
 

@@ -2,7 +2,7 @@ import React from 'react';
 import Layout from './HUD/Layout/Layout';
 import api, { port, isDev } from './api/api';
 import ActionManager, { ConfigManager } from './api/actionManager';
-import { Dota2, DOTA2GSI, PlayerExtension, TeamExtension } from 'dotagsi';
+import { Dota2, DOTA2GSI, PlayerExtension, TeamExtension } from '@lexogrine/dotagsi';
 import io from "socket.io-client";
 import { loadAvatarURL } from './api/avatars';
 import { Match } from './api/interfaces';

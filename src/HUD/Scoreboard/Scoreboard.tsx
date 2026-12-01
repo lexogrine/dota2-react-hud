@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Team, Faction, Player, TeamDraft, Map } from 'dotagsi';
+import { Draft, Team, Faction, Player, TeamDraft, Map } from '@lexogrine/dotagsi';
 import RadiantBorder from './radiantBorder.png';
 import DireBorder from './direBorder.png';
 import "./scoreboard.scss";

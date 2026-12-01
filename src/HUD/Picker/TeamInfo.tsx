@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Team, Faction, Player, TeamDraft } from 'dotagsi';
+import { Draft, Team, Faction, Player, TeamDraft } from '@lexogrine/dotagsi';
 import { TeamBaner } from './Picker';
 
 const TeamInfo = ({ draft, type, players, team }: { draft: Draft, type: Faction, players: Player[], team: Team, }) => {

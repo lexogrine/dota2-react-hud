@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Team, Faction, Player, TeamDraft } from 'dotagsi';
+import { Draft, Team, Faction, Player, TeamDraft } from '@lexogrine/dotagsi';
 import { apiUrl } from '../../api/api';
 
 const TopSideBar = ({ children, type, team, show }: { children: any, type: Faction, team: Team, show: boolean }) => {

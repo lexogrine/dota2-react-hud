@@ -1,4 +1,4 @@
-import { Dota2 } from "dotagsi";
+import { Dota2 } from "@lexogrine/dotagsi";
 import React from "react";
 import { Match } from "../../api/interfaces";
 import MatchBar from "../MatchBar/MatchBar";

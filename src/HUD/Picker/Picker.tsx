@@ -1,5 +1,5 @@
 import React from 'react';
-import { Draft, Faction, TeamDraft } from 'dotagsi';
+import { Draft, Faction, TeamDraft } from '@lexogrine/dotagsi';
 import PlayerPick, { PlayerBan } from './Pick';
 
 const TeamPicker = ({ draft, type, active }: { draft?: TeamDraft, type: Faction, active: boolean }) => {

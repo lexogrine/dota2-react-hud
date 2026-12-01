@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { configs } from "../../App";
 import { apiUrl } from "../../api/api";
 import React from "react";
-import { Player } from "dotagsi";
+import { Player } from "@lexogrine/dotagsi";
 
 export const Avatar = (
   { player, teamId }: { player: Player; teamId?: string | null },

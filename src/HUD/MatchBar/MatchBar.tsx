@@ -1,5 +1,5 @@
 import React from "react";
-import * as I from "dotagsi";
+import * as I from "@lexogrine/dotagsi";
 import "./matchbar.scss";
 import TeamScore from "./TeamScore";
 import { Match } from "../../api/interfaces";
